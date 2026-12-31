@@ -2,7 +2,7 @@
 
 **[parolane.mjawadi.workers.dev](https://parolane.mjawadi.workers.dev/)**
 
-A game for Windows that teaches you a language by walking into its shops. It starts with Greek. Italian, Spanish, French and Japanese are coming soon.
+A game for Windows that teaches you a language by walking into its shops. It starts with Greek. Italian, Spanish, Portuguese, French, German and Japanese are coming soon.
 
 **Get it:** open [the latest release](https://github.com/Mjawadi2002/parolane/releases/latest) and download the file that ends in `.exe`.
 
